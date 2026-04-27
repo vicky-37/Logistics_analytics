@@ -1,0 +1,15 @@
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Power BI temp files (optional)
+*.tmp
+
+# If large datasets later
+data/raw/
+data/processed/
